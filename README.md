@@ -11,6 +11,8 @@ The project bridges natural-language research goals with evidence-aware research
 - Search local literature and Europe PMC results.
 - Upload research documents for metadata extraction and text chunking.
 - Query the knowledge base with citations and source context.
+  <img width="845" height="510" alt="image" src="https://github.com/user-attachments/assets/50376fe8-aa28-4ca2-b7e4-4810c02e2388" />
+
 
 ### AI-assisted research planning
 
@@ -18,12 +20,12 @@ The project bridges natural-language research goals with evidence-aware research
 - Extract chemical and material information from research content.
 - Explain or revise selected text and organize experiment details.
 - Produce export-oriented proposal and research outputs.
-
-### Chemistry utilities
-
 - Look up chemical properties and safety fields.
 - Work with PubChem-shaped chemical records.
 - Display SMILES and chemical structures for supported compounds.
+<img width="891" height="523" alt="image" src="https://github.com/user-attachments/assets/c6d94333-3e4d-4f20-8ae3-efae378d382f" />
+<img width="876" height="429" alt="image" src="https://github.com/user-attachments/assets/79f017c1-6a28-469a-b885-048fb817fe13" />
+
 
 ### MOF workflow
 
@@ -32,6 +34,7 @@ The project bridges natural-language research goals with evidence-aware research
 - Generate and view CIF structures.
 - Connect property-prediction workflows at their integration boundary.
 - Calculate and present X-ray diffraction (XRD) patterns.
+<img width="1537" height="689" alt="image" src="https://github.com/user-attachments/assets/35f5d743-c7cb-4e11-bf09-612d1c6c3ece" />
 
 ### Provider and configuration layer
 
