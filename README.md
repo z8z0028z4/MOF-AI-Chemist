@@ -36,6 +36,8 @@ The project bridges natural-language research goals with evidence-aware research
 - Calculate and present X-ray diffraction (XRD) patterns.
 <img width="1537" height="689" alt="image" src="https://github.com/user-attachments/assets/35f5d743-c7cb-4e11-bf09-612d1c6c3ece" />
 
+<img src="docs/images/cif-viewer.gif" width="420" alt="Rotating 3D MOF crystal structure in the CIF viewer" />
+
 ### Provider and configuration layer
 
 - React frontend and FastAPI backend boundaries keep UI, API, and research services separated.
